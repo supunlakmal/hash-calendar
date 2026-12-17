@@ -34,10 +34,8 @@
   --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
   --shadow-premium: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
   
-  --radius-sm: 8px;
-  --radius-md: 12px;
-  --radius-lg: 16px;
-  --radius-xl: 24px;
+  --radius: 5px;
+  --mobile-button-size: 44px;
 }
 
 body[data-theme="dark"] {
@@ -190,7 +188,7 @@ html[data-app-ready="1"] #splash-loader {
 }
 ::-webkit-scrollbar-thumb {
   background-color: var(--border);
-  border-radius: 20px;
+  border-radius: var(--radius);
   border: 3px solid transparent;
   background-clip: content-box;
   transition: background-color 0.2s;
@@ -224,7 +222,7 @@ button {
   justify-content: center;
   gap: 8px;
   padding: 8px 12px;
-  border-radius: 10px;
+  border-radius: var(--radius);
   border: 1px solid var(--border);
   background: var(--panel);
   color: var(--text);
@@ -333,7 +331,7 @@ button {
   z-index: 9;
   margin: 12px 20px 8px;
   padding: 12px 18px;
-  border-radius: 12px;
+  border-radius: var(--radius);
   border: 1px solid var(--border-soft);
   background: linear-gradient(120deg, var(--accent-soft), transparent);
   box-shadow: var(--shadow-sm);
@@ -374,7 +372,7 @@ button {
   font-weight: 700;
   letter-spacing: 0.08em;
   padding: 4px 10px;
-  border-radius: 8px;
+  border-radius: var(--radius);
   background: var(--panel);
   border: 1px solid var(--border-soft);
   color: var(--text);
@@ -418,7 +416,7 @@ button {
 .brand-mark {
   width: 40px;
   height: 40px;
-  border-radius: 10px;
+  border-radius: var(--radius);
   background: var(--accent);
   color: #fff;
   display: grid;
@@ -470,7 +468,7 @@ button {
 }
 .top-actions::-webkit-scrollbar-thumb {
   background-color: var(--border-soft);
-  border-radius: 4px;
+  border-radius: var(--radius);
 }
 .top-actions::-webkit-scrollbar-thumb:hover {
   background-color: var(--muted);
@@ -513,7 +511,7 @@ button {
 .view-menu-trigger {
   min-width: 112px;
   height: 34px;
-  border-radius: 10px;
+  border-radius: var(--radius);
   padding: 0 10px;
   display: inline-flex;
   align-items: center;
@@ -531,7 +529,7 @@ button {
 .topbar-tool-btn {
   width: 34px;
   height: 34px;
-  border-radius: 10px;
+  border-radius: var(--radius);
   padding: 0;
   display: inline-flex;
   align-items: center;
@@ -544,7 +542,7 @@ button {
 
 .topbar-theme-btn {
   height: 34px;
-  border-radius: 10px;
+  border-radius: var(--radius);
   padding: 0 10px;
   display: inline-flex;
   align-items: center;
@@ -618,7 +616,7 @@ button {
   min-width: 220px;
   max-width: min(320px, 92vw);
   padding: 10px;
-  border-radius: 12px;
+  border-radius: var(--radius);
   border: 1px solid var(--border);
   background: var(--panel);
   box-shadow: var(--shadow-md);
@@ -666,7 +664,7 @@ button {
 }
 
 .menu-dropdown-panel .action-link {
-  border-radius: 8px;
+  border-radius: var(--radius);
   padding: 8px 10px;
   box-shadow: none;
 }
@@ -740,7 +738,7 @@ button {
 .cloud-cta-btn {
   height: 34px;
   padding: 0 14px;
-  border-radius: 999px;
+  border-radius: var(--radius);
   border: 1px solid color-mix(in srgb, #22c55e 32%, var(--border));
   background: linear-gradient(
     135deg,
@@ -788,14 +786,14 @@ button {
   align-items: center;
   background: var(--panel-2);
   border: 1px solid var(--border-soft);
-  border-radius: 999px;
+  border-radius: var(--radius);
   padding: 4px;
 }
 
 button {
   font-size: 0.85rem;
   padding: 8px 16px;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius);
   border: 1px solid var(--border);
   background: var(--panel);
   color: var(--text);
@@ -848,7 +846,7 @@ button.primary:hover {
   color: var(--accent);
   box-shadow: var(--shadow-sm);
   font-weight: 600;
-  border-radius: 999px;
+  border-radius: var(--radius);
 }
 
 button.ghost {
@@ -952,7 +950,7 @@ button:disabled {
 .tz-card {
   background: var(--panel-2);
   padding: 10px 12px;
-  border-radius: 10px;
+  border-radius: var(--radius);
   border: 1px solid var(--border-soft);
   border-left: 4px solid var(--border);
   box-shadow: var(--shadow-sm);
@@ -1013,7 +1011,7 @@ button:disabled {
   padding: 0;
   width: 28px;
   height: 28px;
-  border-radius: 50%;
+  border-radius: var(--radius);
   border: none;
   background: transparent;
   color: var(--muted);
@@ -1069,7 +1067,7 @@ button:disabled {
   gap: 8px;
   min-height: 34px;
   padding: 6px 12px;
-  border-radius: 999px;
+  border-radius: var(--radius);
   font-size: 0.78rem;
   letter-spacing: 0.03em;
 }
@@ -1089,7 +1087,7 @@ button:disabled {
   gap: 8px;
   min-height: 34px;
   padding: 6px 12px;
-  border-radius: 999px;
+  border-radius: var(--radius);
   font-size: 0.76rem;
   letter-spacing: 0.03em;
 }
@@ -1106,7 +1104,7 @@ button:disabled {
 
 .event-search-advanced {
   border: 1px solid var(--border-soft);
-  border-radius: 12px;
+  border-radius: var(--radius);
   background: linear-gradient(
     180deg,
     color-mix(in srgb, var(--panel), transparent 2%),
@@ -1122,7 +1120,7 @@ button:disabled {
 }
 
 .event-filter-bar.active {
-  border-radius: 12px;
+  border-radius: var(--radius);
   box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent), transparent 74%);
 }
 
@@ -1150,7 +1148,7 @@ button:disabled {
   width: 100%;
   min-height: 36px;
   padding: 8px 10px;
-  border-radius: 9px;
+  border-radius: var(--radius);
   border: 1px solid var(--border-soft);
   background: var(--panel);
   color: var(--text);
@@ -1169,7 +1167,7 @@ button:disabled {
   justify-self: end;
   min-height: 36px;
   min-width: 72px;
-  border-radius: 9px;
+  border-radius: var(--radius);
 }
 
 .timeline-controls {
@@ -1182,7 +1180,7 @@ button:disabled {
   align-items: stretch;
   gap: 8px;
   padding: 8px;
-  border-radius: 14px;
+  border-radius: var(--radius);
   border: 1px solid var(--border-soft);
   background: color-mix(in srgb, var(--panel), transparent 8%);
   box-shadow: var(--shadow-sm);
@@ -1206,7 +1204,7 @@ button:disabled {
   position: relative;
   height: 34px;
   width: 100%;
-  border-radius: 10px;
+  border-radius: var(--radius);
   border: 1px solid var(--border-soft);
   background: linear-gradient(
     180deg,
@@ -1234,7 +1232,7 @@ button:disabled {
   top: 9px;
   bottom: 9px;
   min-width: 2px;
-  border-radius: 999px;
+  border-radius: var(--radius);
   background: color-mix(in srgb, var(--accent), transparent 36%);
   opacity: 0.9;
 }
@@ -1265,7 +1263,7 @@ button:disabled {
   left: 0;
   width: 100%;
   min-width: 18px;
-  border-radius: 8px;
+  border-radius: var(--radius);
   border: 1px solid color-mix(in srgb, var(--accent), transparent 35%);
   background: color-mix(in srgb, var(--accent-soft), transparent 12%);
   box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--panel), transparent 40%);
@@ -1276,7 +1274,7 @@ button:disabled {
 .timeline-zoom-btn {
   width: 34px;
   height: 34px;
-  border-radius: 999px;
+  border-radius: var(--radius);
   padding: 0;
   display: inline-flex;
   align-items: center;
@@ -1301,7 +1299,7 @@ button:disabled {
   display: inline-block;
   text-align: center;
   padding: 4px 8px;
-  border-radius: 999px;
+  border-radius: var(--radius);
   border: 1px solid var(--border-soft);
   background: var(--panel);
   color: var(--text);
@@ -1317,7 +1315,7 @@ button:disabled {
 
 .timeline-center-btn {
   padding: 7px 12px;
-  border-radius: 999px;
+  border-radius: var(--radius);
   font-size: 0.74rem;
   font-weight: 600;
   border: 1px solid var(--border);
@@ -1369,7 +1367,7 @@ button:disabled {
 .agenda-date-header {
   margin: 12px 0 4px;
   padding: 6px 12px;
-  border-radius: 999px;
+  border-radius: var(--radius);
   background: var(--panel-2);
   border: 1px solid var(--border-soft);
   font-size: 0.82rem;
@@ -1386,7 +1384,7 @@ button:disabled {
   gap: 12px;
   align-items: center;
   padding: 12px 14px;
-  border-radius: 12px;
+  border-radius: var(--radius);
   border: 1px solid var(--border-soft);
   border-left: 4px solid var(--bg-color, var(--accent));
   background: color-mix(in srgb, var(--bg-color, var(--accent)), transparent 95%);
@@ -1434,7 +1432,7 @@ button:disabled {
 .agenda-empty {
   margin: 20px auto 0;
   padding: 24px;
-  border-radius: 12px;
+  border-radius: var(--radius);
   border: 1px dashed var(--border);
   background: var(--panel-2);
   color: var(--muted);
@@ -1607,7 +1605,7 @@ button:disabled {
 .timeline-event {
   position: absolute;
   height: 56px;
-  border-radius: 14px;
+  border-radius: var(--radius);
   border: 1px solid color-mix(in srgb, var(--bg-color, var(--accent)), #ffffff 70%);
   border-left-width: 4px;
   border-left-color: var(--bg-color, var(--accent));
@@ -1674,7 +1672,7 @@ button:disabled {
   position: absolute;
   left: 18px;
   padding: 14px 16px;
-  border-radius: 12px;
+  border-radius: var(--radius);
   border: 1px dashed var(--border);
   background: color-mix(in srgb, var(--panel-2), transparent 10%);
   color: var(--muted);
@@ -1731,7 +1729,7 @@ button:disabled {
 }
 
 .event-chip {
-  border-radius: 10px;
+  border-radius: var(--radius);
   padding: 4px 10px;
   font-size: 0.72rem;
   display: inline-flex;
@@ -1825,7 +1823,7 @@ body[data-theme="dark"] .event-chip:hover {
 }
 
 .time-event {
-  border-radius: 8px;
+  border-radius: var(--radius);
   padding: 6px 10px;
   font-size: 0.72rem;
   color: #fff;
@@ -1915,7 +1913,7 @@ body[data-theme="dark"] .time-indicator-circle {
 .mini-month {
   border: 1px solid var(--border);
   background: var(--panel);
-  border-radius: 8px;
+  border-radius: var(--radius);
   padding: 12px;
   display: flex;
   flex-direction: column;
@@ -1947,7 +1945,7 @@ body[data-theme="dark"] .time-indicator-circle {
   color: var(--text);
   font-size: 0.65rem;
   padding: 4px 0;
-  border-radius: 4px;
+  border-radius: var(--radius);
   position: relative;
 }
 
@@ -1981,7 +1979,7 @@ body[data-theme="dark"] .time-indicator-circle {
 
 .side-card {
   border: 1px solid var(--border-soft);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius);
   padding: 16px;
   background: var(--panel-2);
   display: flex;
@@ -2013,7 +2011,7 @@ body[data-theme="dark"] .time-indicator-circle {
   justify-content: space-between;
   gap: 10px;
   padding: 8px 10px;
-  border-radius: 6px;
+  border-radius: var(--radius);
   border: 1px solid var(--border-soft);
   background: var(--panel-2);
   cursor: pointer;
@@ -2074,7 +2072,7 @@ body[data-theme="dark"] .time-indicator-circle {
   min-height: 38px;
   padding: 8px 10px;
   text-align: left;
-  border-radius: 8px;
+  border-radius: var(--radius);
 }
 
 .stacked-actions button > i:first-child {
@@ -2138,7 +2136,7 @@ body[data-theme="dark"] .time-indicator-circle {
   flex-direction: column;
   gap: 24px;
   padding: clamp(24px, 5vw, 56px);
-  border-radius: 28px;
+  border-radius: var(--radius);
   background: var(--panel);
   border: 1px solid var(--border);
   box-shadow: var(--shadow-md);
@@ -2237,7 +2235,7 @@ body[data-theme="dark"] .time-indicator-circle {
   justify-content: space-between;
   gap: 12px;
   padding: 8px 12px;
-  border-radius: 10px;
+  border-radius: var(--radius);
   background: var(--panel-2);
   border: 1px solid var(--border-soft);
   font-size: 0.9rem;
@@ -2279,7 +2277,7 @@ body[data-theme="dark"] .time-indicator-circle {
 .tz-modal-card {
   background: var(--panel);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: var(--radius);
   padding: 18px;
   width: min(420px, 92vw);
   box-shadow: var(--shadow-md);
@@ -2314,7 +2312,7 @@ body[data-theme="dark"] .time-indicator-circle {
   gap: 10px;
   text-align: left;
   padding: 8px 10px;
-  border-radius: 8px;
+  border-radius: var(--radius);
   border: 1px solid var(--border-soft);
   background: var(--panel-2);
   font-size: 0.82rem;
@@ -2351,7 +2349,7 @@ body[data-theme="dark"] .time-indicator-circle {
   position: relative;
   background: var(--panel);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: var(--radius);
   padding: 0;
   width: min(520px, 92vw);
   max-height: 90vh;
@@ -2396,7 +2394,7 @@ body[data-theme="dark"] .time-indicator-circle {
   gap: 10px;
   min-width: 0;
   padding: 6px 10px;
-  border-radius: 10px;
+  border-radius: var(--radius);
   border: 1px solid var(--border-soft);
   background: var(--panel-2);
 }
@@ -2447,7 +2445,7 @@ body[data-theme="dark"] .time-indicator-circle {
 
 .command-palette-item {
   width: 100%;
-  border-radius: 10px;
+  border-radius: var(--radius);
   border: 1px solid var(--border-soft);
   background: var(--panel-2);
   color: var(--text);
@@ -2489,7 +2487,7 @@ body[data-theme="dark"] .time-indicator-circle {
 .qr-code {
   padding: 12px;
   background: #ffffff;
-  border-radius: 10px;
+  border-radius: var(--radius);
   border: 1px solid var(--border);
   display: inline-flex;
   align-items: center;
@@ -2508,7 +2506,7 @@ body[data-theme="dark"] .time-indicator-circle {
   background: rgba(217, 48, 37, 0.08);
   border: 1px solid rgba(217, 48, 37, 0.2);
   padding: 10px 12px;
-  border-radius: 8px;
+  border-radius: var(--radius);
   text-align: left;
   align-self: stretch;
   word-break: break-word;
@@ -2531,7 +2529,7 @@ body[data-theme="dark"] .time-indicator-circle {
   margin: 0 auto;
   padding: 16px;
   border: 1px solid #d4dae4;
-  border-radius: 16px;
+  border-radius: var(--radius);
   background: #f8fafc;
   box-shadow: 0 24px 60px rgba(15, 23, 42, 0.24);
   display: flex;
@@ -2571,7 +2569,7 @@ body[data-theme="dark"] .app-launcher-modal-title,
   width: 34px;
   height: 34px;
   padding: 0;
-  border-radius: 10px;
+  border-radius: var(--radius);
   border: 1px solid #d4dae4;
   background: rgba(255, 255, 255, 0.75);
   color: #334155;
@@ -2607,7 +2605,7 @@ body[data-theme="dark"] .app-launcher-modal-close:hover,
   height: min(76vh, 680px);
   min-height: 360px;
   border: 1px solid #d4dae4;
-  border-radius: 12px;
+  border-radius: var(--radius);
   overflow: hidden;
   background: #ffffff;
 }
@@ -2639,7 +2637,7 @@ body[data-theme="dark"] .app-launcher-modal-body,
 .icon-btn {
   width: 32px;
   height: 32px;
-  border-radius: 50%;
+  border-radius: var(--radius);
   padding: 0;
   display: inline-flex;
   align-items: center;
@@ -2690,7 +2688,7 @@ body[data-theme="dark"] .app-launcher-modal-body,
 .field select,
 .field textarea {
   padding: 10px 14px;
-  border-radius: var(--radius-md);
+  border-radius: var(--radius);
   border: 1px solid var(--border-soft);
   background: var(--panel-2);
   color: var(--text);
@@ -2733,7 +2731,7 @@ body[data-theme="dark"] .app-launcher-modal-body,
   height: 36px;
   padding: 0;
   border: 1px solid var(--border-soft);
-  border-radius: 8px;
+  border-radius: var(--radius);
   background: none;
   cursor: pointer;
   flex-shrink: 0;
@@ -2744,7 +2742,7 @@ body[data-theme="dark"] .app-launcher-modal-body,
 }
 
 #event-color::-webkit-color-swatch {
-  border-radius: 6px;
+  border-radius: var(--radius);
   border: none;
 }
 
@@ -2817,7 +2815,7 @@ body[data-theme="dark"] .app-launcher-modal-body,
 
 .template-card {
   border: 1px solid var(--border-soft);
-  border-radius: 10px;
+  border-radius: var(--radius);
   background: var(--panel-2);
   padding: 14px;
   display: flex;
@@ -2839,7 +2837,7 @@ body[data-theme="dark"] .app-launcher-modal-body,
 
 .template-card-link {
   border: 1px solid var(--border-soft);
-  border-radius: 8px;
+  border-radius: var(--radius);
   padding: 8px 10px;
   text-decoration: none;
   font-size: 0.8rem;
@@ -2869,7 +2867,7 @@ body[data-theme="dark"] .app-launcher-modal-body,
 .locked-card {
   background: var(--panel);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: var(--radius);
   padding: 20px;
   text-align: center;
   width: min(320px, 80%);
@@ -2894,7 +2892,7 @@ body[data-theme="dark"] .app-launcher-modal-body,
   width: min(520px, 92vw);
   background: var(--panel);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: var(--radius);
   box-shadow: var(--shadow-md);
   padding: 12px 14px;
 }
@@ -2929,7 +2927,7 @@ body[data-theme="dark"] .app-launcher-modal-body,
   background: var(--panel);
   color: var(--text);
   padding: 10px 14px;
-  border-radius: 8px;
+  border-radius: var(--radius);
   border: 1px solid var(--border);
   box-shadow: var(--shadow-sm);
   min-width: 200px;
@@ -3066,7 +3064,7 @@ body[data-theme="dark"] .app-launcher-modal-body,
     z-index: 30;
     width: 36px;
     height: 36px;
-    border-radius: 50%;
+    border-radius: var(--radius);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -3139,6 +3137,11 @@ body[data-theme="dark"] .app-launcher-modal-body,
     align-items: flex-start;
   }
 
+  .command-palette-btn {
+    width: var(--mobile-button-size);
+    padding: 0;
+  }
+
   .command-palette-btn span {
     display: none;
   }
@@ -3168,7 +3171,7 @@ body[data-theme="dark"] .app-launcher-modal-body,
 
   .focus-shell {
     padding: 24px;
-    border-radius: 20px;
+    border-radius: var(--radius);
   }
 
   .focus-header {
@@ -3281,7 +3284,7 @@ body[data-theme="dark"] .app-launcher-modal-body,
 
   .timeline-event {
     height: 52px;
-    border-radius: 12px;
+    border-radius: var(--radius);
     padding: 7px 10px;
   }
 
@@ -3320,6 +3323,20 @@ body[data-theme="dark"] .app-launcher-modal-body,
     display: flex !important;
   }
 
+  .nav-group button {
+    min-width: var(--mobile-button-size);
+    height: var(--mobile-button-size);
+  }
+
+  #hamburger-btn {
+    width: var(--mobile-button-size);
+    height: var(--mobile-button-size);
+  }
+
+  .command-palette-btn {
+    min-height: var(--mobile-button-size);
+  }
+
   .mobile-drawer,
   .mobile-drawer-backdrop {
     display: flex !important;
@@ -3334,7 +3351,7 @@ body[data-theme="dark"] .app-launcher-modal-body,
   }
 
   .countdown-container {
-    top: var(--topbar-plus-quick, calc(var(--topbar-height, 64px) + 56px));
+    top: var(--topbar-plus-quick, calc(var(--topbar-height, 64px) + 61px));
   }
 
   .layout {
@@ -3378,7 +3395,7 @@ body[data-theme="dark"] .app-launcher-modal-body,
   background: var(--panel);
   width: 95vw;
   max-width: 1200px; /* Wide format for the timeline */
-  border-radius: 12px;
+  border-radius: var(--radius);
   border: 1px solid var(--border);
   box-shadow: var(--shadow-md);
   display: flex;
@@ -3426,7 +3443,7 @@ body[data-theme="dark"] .app-launcher-modal-body,
 #wp-add-zone {
   width: 100%;
   padding: 8px 12px 8px 32px;
-  border-radius: 6px;
+  border-radius: var(--radius);
   border: 1px solid var(--border-soft);
   background: var(--panel-2);
   color: var(--text);
@@ -3447,7 +3464,7 @@ body[data-theme="dark"] .app-launcher-modal-body,
   margin-top: 4px;
   background: var(--panel);
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius: var(--radius);
   box-shadow: var(--shadow-md);
   max-height: 300px;
   overflow-y: auto;
@@ -3544,7 +3561,7 @@ body[data-theme="dark"] .app-launcher-modal-body,
   color: var(--muted);
   cursor: pointer;
   padding: 4px;
-  border-radius: 4px;
+  border-radius: var(--radius);
 }
 
 .wp-control-btn:hover {
@@ -3723,7 +3740,7 @@ body[data-theme="dark"] .app-launcher-modal-body,
   background: var(--panel);
   color: var(--accent);
   border: 1px solid var(--accent);
-  border-radius: 6px;
+  border-radius: var(--radius);
   padding: 7px 14px;
   font-size: 0.85rem;
   font-weight: 600;
@@ -3752,7 +3769,7 @@ body[data-theme="dark"] .app-launcher-modal-body,
   width: 320px;
   background: var(--panel);
   border: 1px solid var(--border);
-  border-radius: 16px;
+  border-radius: var(--radius);
   box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.08);
   padding: 16px;
   z-index: 100;
@@ -3806,7 +3823,7 @@ body[data-theme="dark"] .app-launcher-menu {
   text-decoration: none;
   color: var(--text);
   padding: 12px 8px;
-  border-radius: 12px;
+  border-radius: var(--radius);
   transition: background 0.15s ease, transform 0.1s ease;
   text-align: center;
 }
@@ -3819,7 +3836,7 @@ body[data-theme="dark"] .app-launcher-menu {
 .app-icon-wrapper {
   width: 48px;
   height: 48px;
-  border-radius: 12px;
+  border-radius: var(--radius);
   display: grid;
   place-items: center;
   font-size: 24px;
@@ -3843,7 +3860,7 @@ body[data-theme="dark"] .app-launcher-menu {
     width: min(100vw, 100vw);
     max-height: 92vh;
     padding: 12px;
-    border-radius: 16px 16px 0 0;
+    border-radius: var(--radius) var(--radius) 0 0;
   }
 
   .app-launcher-modal-body {
@@ -3858,7 +3875,7 @@ body[data-theme="dark"] .app-launcher-menu {
     left: 0;
     right: 0;
     width: 100%;
-    border-radius: 24px 24px 0 0;
+    border-radius: var(--radius) var(--radius) 0 0;
     transform-origin: bottom center;
     animation: slide-up 0.3s cubic-bezier(0.2, 0, 0, 1);
     border-bottom: none;
@@ -3930,7 +3947,7 @@ body[data-theme="dark"] .ripple {
   background: linear-gradient(90deg, var(--panel-2) 25%, var(--border-soft) 50%, var(--panel-2) 75%);
   background-size: 200% 100%;
   animation: skeleton-shimmer 1.5s infinite;
-  border-radius: 4px;
+  border-radius: var(--radius);
 }
 
 @keyframes skeleton-shimmer {
@@ -3955,8 +3972,9 @@ body[data-theme="dark"] .ripple {
   display: none;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  padding: 8px 16px;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 8px 12px;
   background: var(--panel);
   border-bottom: 1px solid var(--border);
   position: sticky;
@@ -3965,9 +3983,9 @@ body[data-theme="dark"] .ripple {
 }
 
 .quick-action-btn {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
+  flex: 0 0 var(--mobile-button-size);
+  height: var(--mobile-button-size);
+  border-radius: var(--radius);
   border: 1px solid var(--border);
   background: var(--panel-2);
   color: var(--text);
@@ -4086,7 +4104,7 @@ body[data-theme="dark"] .ripple {
   gap: 2px;
   background: var(--panel-2);
   border: 1px solid var(--border-soft);
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius);
   overflow: hidden;
 }
 
@@ -4142,7 +4160,7 @@ body[data-theme="dark"] .ripple {
   gap: 10px;
   min-height: 48px;
   padding: 10px 12px;
-  border-radius: 12px;
+  border-radius: var(--radius);
   border: 1px solid var(--border);
   background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
   color: var(--text);
@@ -4170,7 +4188,7 @@ body[data-theme="dark"] .ripple {
   width: 28px;
   min-width: 28px;
   height: 28px;
-  border-radius: 9px;
+  border-radius: var(--radius);
   display: inline-flex;
   align-items: center;
   justify-content: center;

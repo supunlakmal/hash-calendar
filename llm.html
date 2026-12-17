@@ -75,13 +75,13 @@
       transition: transform 150ms ease;
     }
     .brand:hover { transform: translateY(-1px); }
-    .brand img { width: 34px; height: 34px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    .brand img { width: 34px; height: 34px; border-radius: 5px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
 
     .actions { display: flex; gap: 8px; flex-wrap: wrap; }
 
     .btn {
       border: 1px solid var(--border-color); background: var(--bg-secondary);
-      color: var(--text-primary); text-decoration: none; border-radius: 10px;
+      color: var(--text-primary); text-decoration: none; border-radius: 5px;
       padding: 10px 16px; font-weight: 600; font-size: 0.92rem;
       transition: all 150ms ease; cursor: pointer;
     }
@@ -93,7 +93,7 @@
 
     .card {
       background: var(--bg-secondary); border: 1px solid var(--border-color);
-      border-radius: 16px; box-shadow: 0 16px 34px rgba(0,0,0,0.06);
+      border-radius: 5px; box-shadow: 0 16px 34px rgba(0,0,0,0.06);
       transition: box-shadow 200ms ease;
     }
 
@@ -101,12 +101,12 @@
     .toc h2 { margin: 0 0 12px; font-size: 1rem; font-family: 'Fraunces', serif; font-weight: 700; }
     .toc a {
       display: block; text-decoration: none; color: var(--text-primary);
-      padding: 8px 10px; border-radius: 8px; margin-bottom: 4px;
+      padding: 8px 10px; border-radius: 5px; margin-bottom: 4px;
       font-size: 0.92rem; transition: all 150ms ease; position: relative;
     }
     .toc a::before {
       content: ''; position: absolute; left: 0; top: 50%; transform: translateY(-50%);
-      width: 3px; height: 0; background: var(--accent-primary); border-radius: 2px;
+      width: 3px; height: 0; background: var(--accent-primary); border-radius: 5px;
       transition: height 150ms ease;
     }
     .toc a:hover { background: var(--accent-light); padding-left: 16px; }
@@ -126,19 +126,19 @@
     code {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
       background: var(--code-bg); border: 1px solid var(--code-border);
-      border-radius: 6px; padding: 2px 6px; font-size: 0.92em;
+      border-radius: 5px; padding: 2px 6px; font-size: 0.92em;
     }
 
     pre {
       margin: 12px 0 16px; padding: 14px 16px; overflow: auto;
-      border-radius: 10px; border: 1px solid var(--code-border);
+      border-radius: 5px; border: 1px solid var(--code-border);
       background: var(--code-bg); font-size: 0.86rem; line-height: 1.6;
     }
     pre code { border: none; padding: 0; background: transparent; }
 
     .tip {
       margin: 10px 0 14px; padding: 12px 14px; border: 1px solid #cfe2f7;
-      border-radius: 10px; background: var(--accent-light);
+      border-radius: 5px; background: var(--accent-light);
       font-size: 0.95rem; position: relative; padding-left: 40px;
     }
     .tip::before { content: '\1F4A1'; position: absolute; left: 14px; top: 12px; font-size: 1.2rem; }

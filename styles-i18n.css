@@ -158,7 +158,7 @@ body[lang="si"] {
   gap: 8px;
   background: var(--panel);
   border: 1px solid var(--border);
-  border-radius: 6px;
+  border-radius: 5px;
   padding: 7px 12px;
   cursor: pointer;
   color: var(--text);
@@ -184,7 +184,7 @@ body[lang="si"] {
   min-width: 160px;
   background: var(--panel);
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius: 5px;
   box-shadow: 0 10px 25px rgba(0,0,0,0.15);
   z-index: 1000;
   overflow: hidden;
