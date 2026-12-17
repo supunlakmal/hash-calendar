@@ -4,3 +4,4 @@ https://hash-calendar.netlify.app/help.html
 https://hash-calendar.netlify.app/about.html
 https://hash-calendar.netlify.app/faq.html
 https://hash-calendar.netlify.app/json.html
+https://hash-calendar.netlify.app/llm.html
