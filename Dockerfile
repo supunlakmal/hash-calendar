@@ -7,6 +7,8 @@ WORKDIR /app
 COPY *.html *.css script.js sw.js manifest.json ./
 COPY modules/ ./modules/
 COPY locales/ ./locales/
+COPY si/index.html ./si/index.html
+COPY ta/index.html ./ta/index.html
 COPY demo/ ./demo/
 COPY logo.png favicon.ico favicon.png apple-touch-icon.png ./
 COPY robots.txt sitemap.xml sitemap.txt ./

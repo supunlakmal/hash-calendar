@@ -30,8 +30,8 @@
     }
     header @html Cache-Control "public, max-age=0, must-revalidate"
     
-    # Hash-calendar SPA: rewrite hash-based routes to index.html
-    try_files {path} /index.html
+    # Serve localized pages before falling back to the calendar.
+    try_files {path} {path}/index.html /index.html
     
     # Log requests
     log {
