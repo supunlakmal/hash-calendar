@@ -4,8 +4,9 @@ FROM node:18-alpine AS base
 WORKDIR /app
 
 # Copy only the necessary files for serving
-COPY index.html json.html 404.html privacy.html help.html about.html styles.css script.js sw.js manifest.json ./
+COPY *.html *.css script.js sw.js manifest.json ./
 COPY modules/ ./modules/
+COPY locales/ ./locales/
 COPY demo/ ./demo/
 COPY logo.png favicon.ico favicon.png apple-touch-icon.png ./
 COPY robots.txt sitemap.xml sitemap.txt ./
